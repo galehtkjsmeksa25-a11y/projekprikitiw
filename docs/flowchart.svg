@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1300" viewBox="0 0 1000 1300" font-family="Arial, sans-serif">
+  <title>Alur Program - Stok Barang Toko</title>
+  <defs>
+    <marker id="panah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b4a6f"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="1300" fill="#ffffff"/>
+  <text x="500" y="20" text-anchor="middle" font-size="17" font-weight="bold" fill="#2b4a6f">Alur Program — Stok Barang Toko</text>
+
+  <!-- garis / panah -->
+  <g fill="none" stroke="#2b4a6f" stroke-width="2" marker-end="url(#panah)">
+    <path d="M 500 82 L 500 120"/>
+    <path d="M 500 176 L 500 210"/>
+    <path d="M 500 266 L 500 285"/>
+    <path d="M 380 330 L 220 400"/>
+    <path d="M 620 330 L 780 400"/>
+    <path d="M 220 456 L 500 495"/>
+    <path d="M 780 456 L 500 495"/>
+    <path d="M 500 547 L 500 570"/>
+    <path d="M 380 615 L 220 685"/>
+    <path d="M 620 615 L 780 685"/>
+    <path d="M 220 741 L 420 780"/>
+    <path d="M 780 741 L 580 780"/>
+    <path d="M 500 832 L 500 855"/>
+    <path d="M 380 900 L 130 980"/>
+    <path d="M 620 900 L 850 980"/>
+    <path d="M 500 945 L 370 980"/>
+    <path d="M 500 945 L 610 980"/>
+    <path d="M 130 1044 L 130 1065"/>
+    <path d="M 240 1105 L 370 1175"/>
+    <path d="M 130 1145 L 130 1175"/>
+    <path d="M 670 806 L 740 806"/>
+    <path d="M 960 1012 L 975 1012 L 975 762 L 500 762 L 500 780" stroke-dasharray="6 4"/>
+  </g>
+
+  <!-- label cabang -->
+  <g font-size="12" fill="#c0392b">
+    <text x="285" y="352">Ya</text>
+    <text x="710" y="352">Tidak</text>
+    <text x="285" y="638">Ya</text>
+    <text x="710" y="638">Tidak</text>
+    <text x="285" y="1148">Ya</text>
+    <text x="145" y="1168">Tidak</text>
+  </g>
+  <text x="690" y="754" font-size="12" fill="#777777">kembali ke perulangan</text>
+
+  <!-- kotak proses -->
+  <g fill="#eef3f8" stroke="#2b4a6f" stroke-width="2">
+    <rect x="350" y="30" width="300" height="52" rx="8"/>
+    <rect x="330" y="120" width="340" height="56" rx="8"/>
+    <rect x="300" y="210" width="400" height="56" rx="8"/>
+    <rect x="70" y="400" width="300" height="56" rx="8"/>
+    <rect x="630" y="400" width="300" height="56" rx="8"/>
+    <rect x="330" y="495" width="340" height="52" rx="8"/>
+    <rect x="70" y="685" width="300" height="56" rx="8"/>
+    <rect x="630" y="685" width="300" height="56" rx="8"/>
+    <rect x="330" y="780" width="340" height="52" rx="8"/>
+    <rect x="20" y="980" width="220" height="64" rx="8"/>
+    <rect x="260" y="980" width="220" height="64" rx="8"/>
+    <rect x="500" y="980" width="220" height="64" rx="8"/>
+    <rect x="740" y="980" width="220" height="64" rx="8"/>
+    <rect x="20" y="1175" width="220" height="56" rx="8"/>
+    <rect x="260" y="1175" width="220" height="56" rx="8"/>
+    <rect x="740" y="780" width="230" height="52" rx="8" fill="#e8f5e9" stroke="#1e8449"/>
+  </g>
+
+  <!-- keputusan -->
+  <g fill="#fff3cd" stroke="#b8860b" stroke-width="2">
+    <polygon points="500,285 620,330 500,375 380,330"/>
+    <polygon points="500,570 620,615 500,660 380,615"/>
+    <polygon points="500,855 620,900 500,945 380,900"/>
+    <polygon points="130,1065 240,1105 130,1145 20,1105"/>
+  </g>
+
+  <!-- teks -->
+  <g text-anchor="middle" font-size="14" fill="#1b2b3a">
+    <text x="500" y="61">Mulai: jalankan main.py</text>
+
+    <text x="500" y="139"><tspan x="500">Import json, os, datetime, flet</tspan><tspan x="500" dy="18">Tentukan FOLDER penyimpanan</tspan></text>
+
+    <text x="500" y="238">Baca file JSON: stok, satuan, kas, sesi, log</text>
+
+    <text x="500" y="335" font-size="13">File JSON rusak?</text>
+
+    <text x="220" y="421"><tspan x="220">Simpan cadangan .rusak</tspan><tspan x="220" dy="18">Gunakan data awal</tspan></text>
+    <text x="780" y="433">Data siap dipakai</text>
+
+    <text x="500" y="526">Tampilkan antarmuka: fungsi isi()</text>
+
+    <text x="500" y="620" font-size="13">kas.json belum ada?</text>
+
+    <text x="220" y="706"><tspan x="220">Form Uang dimiliki</tspan><tspan x="220" dy="18">Simpan saldo awal</tspan></text>
+    <text x="780" y="706"><tspan x="780">cek_awal()</tspan><tspan x="780" dy="18">Cek stok habis / menipis</tspan></text>
+
+    <text x="500" y="811" font-weight="bold">PERULANGAN: tunggu aksi pengguna</text>
+
+    <text x="500" y="905" font-size="13">Aksi apa?</text>
+
+    <text x="130" y="993" font-size="13"><tspan x="130">Ketuk barang: menu Jual,</tspan><tspan x="130" dy="16">Stok Masuk/Keluar,</tspan><tspan x="130" dy="16">Satuan, Hapus</tspan></text>
+    <text x="370" y="1005" font-size="13"><tspan x="370">Mulai / Selesai Jualan</tspan><tspan x="370" dy="16">Catat sesi + rekap</tspan></text>
+    <text x="610" y="1005" font-size="13"><tspan x="610">Hasil Penjualan</tspan><tspan x="610" dy="16">Laporan 5 tab</tspan></text>
+    <text x="850" y="1005" font-size="13"><tspan x="850">Ketik di kolom cari</tspan><tspan x="850" dy="16">Filter daftar</tspan></text>
+
+    <text x="130" y="1110" font-size="13">Validasi input lolos?</text>
+
+    <text x="130" y="1195" font-size="13"><tspan x="130">Pesan galat,</tspan><tspan x="130" dy="16">form tetap terbuka</tspan></text>
+    <text x="370" y="1195" font-size="13"><tspan x="370">Ubah data, tulis JSON,</tspan><tspan x="370" dy="16">isi() ulang</tspan></text>
+    <text x="855" y="799" font-size="13"><tspan x="855">Tutup aplikasi</tspan><tspan x="855" dy="16">Selesai: data tersimpan</tspan></text>
+  </g>
+</svg>

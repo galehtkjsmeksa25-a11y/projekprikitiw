@@ -33,7 +33,7 @@ Ceritakan berurutan dan jujur (boleh tunjukkan riwayat commit GitHub):
 
 ## Bagian 4 — Alur program (± 1,5 menit, rekam layar)
 
-- Buka `docs/ALUR_PROGRAM.md` di editor/browser, tunjukkan flowchart Mermaid.
+- Buka `docs/flowchart.svg` (atau `docs/flowchart.html` / `docs/flowchart-preview.jpg`) di browser, tunjukkan flowchart-nya. Pseudocode dan penjelasan baris ada di `docs/ALUR_PROGRAM.md`.
 - Jelaskan: mulai dari `ft.app(main)` → baca JSON → tampilkan daftar → perulangan menunggu aksi → validasi → ubah data & simpan → selesai saat jendela ditutup.
 - Tunjukkan juga pseudocode dan sebutkan di baris mana if/else, `for`, dan fungsi dipakai (sudah ada di file itu).
 

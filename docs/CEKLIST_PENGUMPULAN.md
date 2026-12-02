@@ -20,7 +20,7 @@ Batas akhir: **Minggu, 6 Desember 2026, 24.00 WIB**. Kumpulkan lewat classroom: 
 - [x] `main.py` berisi program yang bisa dijalankan
 - [x] `README.md`: judul, deskripsi, fitur, cara menjalankan, nama pembuat
 - [x] `AI_LOG.md`: tool, tujuan, contoh prompt, verifikasi, modifikasi — **lengkapi bagian `ISI SENDIRI`**
-- [x] `docs/ALUR_PROGRAM.md`: flowchart + pseudocode
+- [x] `docs/ALUR_PROGRAM.md`: flowchart + pseudocode; `docs/flowchart.svg` / `.html` / `-preview.jpg`: versi gambar siap ditunjukkan
 - [x] `docs/PANDUAN_VIDEO.md` dan `docs/CEKLIST_PENGUMPULAN.md`
 - [ ] `docs/utama.png` dan `docs/laporan.png` — screenshot tampilan program, lalu hapus tanda komentar di `README.md`
 - [x] Riwayat commit bertahap (10 commit lama + commit dokumentasi baru)

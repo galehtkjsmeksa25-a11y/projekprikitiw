@@ -48,6 +48,7 @@ Saat pertama kali dibuka, aplikasi meminta **uang dimiliki (saldo awal)**. Data 
 | `README.md` | Judul, deskripsi, fitur, cara menjalankan, pembuat |
 | `AI_LOG.md` | Catatan jujur penggunaan AI selama pembuatan projek |
 | `docs/ALUR_PROGRAM.md` | Flowchart (Mermaid) dan pseudocode beserta penjelasannya |
+| `docs/flowchart.svg`, `docs/flowchart.html`, `docs/flowchart-preview.jpg` | Versi flowchart siap dibuka/ditunjukkan di video (tanpa perlu Mermaid) |
 | `docs/PANDUAN_VIDEO.md` | Catatan poin untuk 11 bagian video presentasi |
 | `docs/CEKLIST_PENGUMPULAN.md` | Daftar periksa sebelum mengumpulkan |
 | `docs/utama.png`, `docs/laporan.png` | Screenshot tampilan program (akan ditambahkan) |

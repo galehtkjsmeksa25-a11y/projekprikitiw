@@ -4,34 +4,36 @@ Dipakai untuk **Bagian 4 (Alur Program)** video. Flowchart ini dibuat sesuai kod
 
 ## Flowchart
 
+Kalau diagram Mermaid di bawah tidak merender di editor kamu (misalnya VS Code tanpa extension Mermaid), buka saja file **`docs/flowchart.svg`** — itu gambar siap pakai dan bisa langsung ditunjukkan di video.
+
 ```mermaid
 flowchart TD
-    A[Mulai: jalankan main.py] --> B[Import json, os, datetime, flet<br/>tentukan FOLDER]
-    B --> C[Baca file JSON: stok, satuan, kas, sesi, dan log]
-    C --> D{File JSON rusak?}
-    D -- Ya --> E[Simpan cadangan .rusak<br/>pakai data awal]
-    D -- Tidak --> F[Data siap dipakai]
-    E --> F
-    F --> G[Tampilkan antarmuka lewat fungsi isi()]
-    G --> H{kas.json belum ada?}
-    H -- Ya --> I[Form Uang dimiliki<br/>simpan saldo awal]
-    H -- Tidak --> J[cek_awal: cek stok habis atau menipis]
-    I --> J
-    J --> K[PERULANGAN: tunggu aksi pengguna]
-    K --> L{Aksi apa?}
-    L -- Ketuk barang --> M[Menu: Jual / Stok Masuk / Stok Keluar<br/>/ Atur Satuan / Hapus]
-    L -- Mulai / Selesai Jualan --> N[Catat sesi lalu hitung rekap]
-    L -- Hasil Penjualan --> O[Tampilkan laporan 5 tab]
-    L -- Ketik di kolom cari --> P[Filter daftar lalu isi() ulang]
-    M --> Q{Validasi input lolos?}
-    Q -- Tidak --> R[Tampilkan pesan galat,<br/>form tetap terbuka]
-    Q -- Ya --> S[Ubah data, tulis JSON, isi() ulang]
+    A["Mulai: jalankan main.py"] --> B["Import json, os, datetime, flet; tentukan FOLDER"]
+    B --> C["Baca file JSON: stok, satuan, kas, sesi, dan log"]
+    C --> D{"File JSON rusak?"}
+    D -- Ya --> E["Simpan cadangan .rusak; pakai data awal"]
+    D -- Tidak --> F["Data siap dipakai"]
+    E --> G["Tampilkan antarmuka lewat fungsi isi()"]
+    F --> G
+    G --> H{"kas.json belum ada?"}
+    H -- Ya --> I["Form Uang dimiliki; simpan saldo awal"]
+    H -- Tidak --> J["cek_awal: cek stok habis atau menipis"]
+    I --> K["PERULANGAN: tunggu aksi pengguna"]
+    J --> K
+    K --> L{"Aksi apa?"}
+    L -->|Ketuk barang| M["Menu: Jual / Stok Masuk / Stok Keluar / Atur Satuan / Hapus"]
+    L -->|Mulai / Selesai Jualan| N["Catat sesi lalu hitung rekap"]
+    L -->|Hasil Penjualan| O["Tampilkan laporan 5 tab"]
+    L -->|Ketik di kolom cari| P["Filter daftar lalu isi() ulang"]
+    M --> Q{"Validasi input lolos?"}
+    Q -- Tidak --> R["Tampilkan pesan galat; form tetap terbuka"]
+    Q -- Ya --> S["Ubah data, tulis JSON, isi() ulang"]
     R --> K
     S --> K
     N --> K
     O --> K
     P --> K
-    K -- Tutup aplikasi --> T[Selesai: semua perubahan tersimpan di JSON]
+    K -->|Tutup aplikasi| T["Selesai: semua perubahan tersimpan di JSON"]
 ```
 
 ## Pseudocode
