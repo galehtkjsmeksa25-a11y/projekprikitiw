@@ -6,7 +6,7 @@ Dokumen ini dicatat jujur sesuai juknis Bagian 7. **Bagian bertanda `ISI SENDIRI
 
 | AI / tool | Untuk apa | Kapan |
 |---|---|---|
-| claude | ISI SENDIRI (cari ide, jelasin konsep, cari error, minta contoh) | ISI SENDIRI |
+| claude | Membantu menyelesaikan masalah | ISI SENDIRI |
 | Asisten AI di OpenCode | Merapikan README, membuat `docs/ALUR_PROGRAM.md`, `docs/PANDUAN_VIDEO.md`, `docs/CEKLIST_PENGUMPULAN.md`, dan template ini | 2 Des 2026 |
 
 ## Contoh prompt yang benar-benar kamu tulis
